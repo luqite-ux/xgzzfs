@@ -66,45 +66,40 @@ const FALLBACK_CATEGORIES: StoreCategory[] = [
 
 const YH_GALLERY = [
   { src: `${R2_BASE}/products/yunjian-huaxu/yh-01.jpg`, label: 'Raspberry — Front View', alt: 'Yunjian Huaxu raspberry wool cardigan front view with hand floral embroidery' },
-  { src: `${R2_BASE}/products/yunjian-huaxu/yh-02.jpg`, label: 'Raspberry — Placket Detail', alt: 'Close-up of scalloped neckline and fabric-covered knit buttons in raspberry' },
-  { src: `${R2_BASE}/products/yunjian-huaxu/yh-03.jpg`, label: 'Raspberry — Embroidery Close-Up', alt: 'Hand-crafted 3D floral wool embroidery cluster detail' },
-  { src: `${R2_BASE}/products/yunjian-huaxu/yh-04.jpg`, label: 'Raspberry — Back Silhouette', alt: 'Back view of loose-fitting raspberry wool knit cardigan' },
+  { src: `${R2_BASE}/products/yunjian-huaxu/yh-10.jpg`, label: 'Off-White — Placket & Buttons', alt: 'Color-matched knit-covered buttons and scalloped placket on off-white cardigan' },
+  { src: `${R2_BASE}/products/yunjian-huaxu/yh-11.jpg`, label: 'Off-White — Front Embroidery Detail', alt: 'Off-white 3D hand floral embroidery and ruffled collar' },
+  { src: `${R2_BASE}/products/yunjian-huaxu/yh-12.jpg`, label: 'Off-White — Neckline Close-Up', alt: 'Close-up of scalloped neckline and hand-applied floral embroidery in off-white' },
+  { src: `${R2_BASE}/products/yunjian-huaxu/yh-02.jpg`, label: 'Raspberry — Back Silhouette', alt: 'Back view of loose-fitting raspberry wool knit cardigan' },
+  { src: `${R2_BASE}/products/yunjian-huaxu/yh-03.jpg`, label: 'Raspberry — Collar & Embroidery', alt: 'Hand-crafted 3D floral wool embroidery along scalloped neckline in raspberry' },
+  { src: `${R2_BASE}/products/yunjian-huaxu/yh-04.jpg`, label: 'Raspberry — Placket Close-Up', alt: 'Close-up of scalloped front placket and fabric-covered knit buttons in raspberry' },
   { src: `${R2_BASE}/products/yunjian-huaxu/yh-05.jpg`, label: 'Raspberry — Ribbed Cuff', alt: 'Ribbed sleeve cuff and brushed wool yarn texture in raspberry' },
-  { src: `${R2_BASE}/products/yunjian-huaxu/yh-06.jpg`, label: 'Raspberry — Hem & Drape', alt: 'Folded drape and knit density of raspberry wool cardigan' },
+  { src: `${R2_BASE}/products/yunjian-huaxu/yh-06.jpg`, label: 'Raspberry — Brushed Wool Texture', alt: 'Soft brushed wool texture close-up in raspberry' },
   { src: `${R2_BASE}/products/yunjian-huaxu/yh-07.jpg`, label: 'Off-White — Front View', alt: 'Yunjian Huaxu off-white wool cardigan front view with floral embroidery' },
-  { src: `${R2_BASE}/products/yunjian-huaxu/yh-08.jpg`, label: 'Off-White — Embroidery Detail', alt: 'Off-white 3D hand floral embroidery and ruffled collar' },
-  { src: `${R2_BASE}/products/yunjian-huaxu/yh-09.jpg`, label: 'Off-White — Button Placket', alt: 'Color-matched knit-covered buttons on off-white cardigan' },
-  { src: `${R2_BASE}/products/yunjian-huaxu/yh-10.jpg`, label: 'Off-White — Back View', alt: 'Back view of off-white brushed wool cardigan' },
-  { src: `${R2_BASE}/products/yunjian-huaxu/yh-11.jpg`, label: 'Off-White — Sleeve & Cuff', alt: 'Ribbed sleeve finish on off-white wool cardigan' },
-  { src: `${R2_BASE}/products/yunjian-huaxu/yh-12.jpg`, label: 'Off-White — Fabric Texture', alt: 'Soft brushed wool texture close-up in off-white' },
-  { src: `${R2_BASE}/products/yunjian-huaxu/yh-excel-embed.jpg`, label: 'Studio Master View', alt: 'High-resolution studio master view of Yunjian Huaxu embroidered cardigan' },
+  { src: `${R2_BASE}/products/yunjian-huaxu/yh-08.jpg`, label: 'Off-White — Back View', alt: 'Back view of off-white brushed wool cardigan' },
+  { src: `${R2_BASE}/products/yunjian-huaxu/yh-09.jpg`, label: 'Off-White — Sleeve & Cuff', alt: 'Ribbed sleeve finish on off-white wool cardigan' },
 ]
 
 const BF_GALLERY = [
   { src: `${R2_BASE}/products/butterfly-base/bf-00-front.jpg`, label: 'Off-White — Draped Front', alt: '3D embossed butterfly hollow-out knit base layer draped front view' },
   { src: `${R2_BASE}/products/butterfly-base/bf-01.jpg`, label: 'Off-White — Flat Lay Front', alt: 'Flat-lay front view of off-white 3D butterfly knit base layer' },
-  { src: `${R2_BASE}/products/butterfly-base/bf-02.jpg`, label: 'Off-White — Back View', alt: 'Back view of non-sheer hollow-out butterfly knit base layer' },
-  { src: `${R2_BASE}/products/butterfly-base/bf-03.jpg`, label: 'Off-White — Neckline Trim', alt: 'Lettuce-edge ruffled crew neckline detail' },
-  { src: `${R2_BASE}/products/butterfly-base/bf-04.jpg`, label: 'Off-White — Sleeve Motif', alt: '3D embossed butterfly jacquard along sleeve and ruffled cuff' },
-  { src: `${R2_BASE}/products/butterfly-base/bf-05.jpg`, label: 'Off-White — Relief Texture', alt: 'Close-up of raised butterfly embroidery over openwork knit ground' },
-  { src: `${R2_BASE}/products/butterfly-base/bf-06.jpg`, label: 'Off-White — Hem Detail', alt: 'Scalloped lettuce-edge hem construction' },
-  { src: `${R2_BASE}/products/butterfly-base/bf-07.jpg`, label: 'Off-White — Shoulder Seam', alt: 'Clean shoulder linking seam on off-white knit base layer' },
+  { src: `${R2_BASE}/products/butterfly-base/bf-02.jpg`, label: 'Off-White — Neckline Trim', alt: 'Lettuce-edge ruffled crew neckline detail' },
+  { src: `${R2_BASE}/products/butterfly-base/bf-03.jpg`, label: 'Off-White — Sleeve Motif', alt: '3D embossed butterfly jacquard along sleeve and ruffled cuff' },
+  { src: `${R2_BASE}/products/butterfly-base/bf-05.jpg`, label: 'Off-White — Hem Detail', alt: 'Scalloped lettuce-edge hem construction' },
+  { src: `${R2_BASE}/products/butterfly-base/bf-06.jpg`, label: 'Off-White — Relief Texture', alt: 'Close-up of raised butterfly embroidery over openwork knit ground' },
+  { src: `${R2_BASE}/products/butterfly-base/bf-07.jpg`, label: 'Off-White — Lower Hem Drape', alt: 'Clean lettuce-edge lower hem on off-white knit base layer' },
   { src: `${R2_BASE}/products/butterfly-base/bf-08.jpg`, label: 'Off-White — Folded Layering', alt: 'Folded knit base layer showing soft skin-friendly drape' },
-  { src: `${R2_BASE}/products/butterfly-base/bf-09.jpg`, label: 'Off-White — Openwork Macro', alt: 'Macro inspection of breathable non-sheer hollow-out mesh' },
-  { src: `${R2_BASE}/products/butterfly-base/bf-excel-embed.jpg`, label: 'Studio Master View', alt: 'High-resolution studio master view of 3D butterfly knit base layer' },
+  { src: `${R2_BASE}/products/butterfly-base/bf-09.jpg`, label: 'Off-White — Shoulder & Neck Seam', alt: 'Precision shoulder linking and neckline detail on butterfly knit base layer' },
 ]
 
 const BC_GALLERY = [
   { src: `${R2_BASE}/products/baicha/bc-01-front-a.jpg`, label: 'Off-White — Front View', alt: 'White Tea off-white vertical eyelet ribbed knit sweater front view' },
-  { src: `${R2_BASE}/products/baicha/bc-02-front-b.jpg`, label: 'Off-White — Alternate Front', alt: 'White Tea knit sweater full silhouette showing lettuce-edge mock neck' },
-  { src: `${R2_BASE}/products/baicha/bc-03-back.jpg`, label: 'Off-White — Back View', alt: 'Back view of White Tea vertical eyelet ribbed knit sweater' },
   { src: `${R2_BASE}/products/baicha/bc-detail-01.jpg`, label: 'Eyelet Rib Texture', alt: 'Macro view of vertical eyelet openwork columns and raised ribs' },
   { src: `${R2_BASE}/products/baicha/bc-detail-02.jpg`, label: 'Mock Neck Ruffle', alt: 'Lettuce-edge ruffled mock neck finish' },
   { src: `${R2_BASE}/products/baicha/bc-detail-03.jpg`, label: 'Sleeve & Cuff Trim', alt: 'Flared cuff with lettuce-edge trim on White Tea knit sweater' },
   { src: `${R2_BASE}/products/baicha/bc-detail-04.jpg`, label: 'Hem Detail', alt: 'Wavy lettuce-edge bottom hem construction' },
   { src: `${R2_BASE}/products/baicha/bc-detail-05.jpg`, label: 'Yarn Handfeel', alt: 'Close-up of soft off-white fine knit drape' },
   { src: `${R2_BASE}/products/baicha/bc-detail-06.jpg`, label: 'Shoulder Linking', alt: 'Precision shoulder linking seam on White Tea knit sweater' },
-  { src: `${R2_BASE}/products/baicha/bc-excel-embed.jpg`, label: 'Studio Master View', alt: 'High-resolution studio master view of White Tea ribbed knit sweater' },
+  { src: `${R2_BASE}/products/baicha/bc-03-back.jpg`, label: 'Off-White — Back View', alt: 'Back view of White Tea vertical eyelet ribbed knit sweater' },
 ]
 
 const FALLBACK_PRODUCTS: StoreProduct[] = [
@@ -315,14 +310,18 @@ async function fetchLiveSnapshot(): Promise<Snapshot> {
             const slug = String(row.slug || '')
             const fb = FALLBACK_PRODUCTS.find((p) => p.slug === slug)
             const extra = (row.extra_data as Record<string, unknown>) || {}
-            const galleryUrls = Array.isArray(extra.gallery) ? (extra.gallery as string[]) : []
+            const rawGalleryUrls = Array.isArray(extra.gallery) ? (extra.gallery as string[]) : []
+            const galleryUrls = Array.from(new Set(rawGalleryUrls.filter(Boolean)))
             const images =
               galleryUrls.length > 0
-                ? galleryUrls.map((src, idx) => ({
-                    src,
-                    label: fb?.images[idx]?.label || `View ${idx + 1}`,
-                    alt: fb?.images[idx]?.alt || `${String(row.name_en || row.name)} view ${idx + 1}`,
-                  }))
+                ? galleryUrls.map((src, idx) => {
+                    const matched = fb?.images.find((item) => item.src === src)
+                    return {
+                      src,
+                      label: matched?.label || `View ${idx + 1}`,
+                      alt: matched?.alt || `${String(row.name_en || row.name)} view ${idx + 1}`,
+                    }
+                  })
                 : fb?.images || [{ src: String(row.image_url || ''), label: 'Primary', alt: String(row.name_en || row.name) }]
             const rawSpecs = (row.specs as Record<string, string>) || {}
             const specs =
